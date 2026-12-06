@@ -1,4 +1,4 @@
-package ru.hogwarts.school;
+package ru.hogwarts.school.Controller;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -26,7 +26,7 @@ public class FacultyControllerTest {
     private TestRestTemplate restTemplate;
 
     private String getBaseUrl() {
-        return "http://localHost" + port + "/faculty";
+        return "http://localHost:" + port + "/faculty";
     }
 
     @Test

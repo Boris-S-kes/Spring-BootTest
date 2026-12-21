@@ -66,7 +66,6 @@ public class AvatarController {
             is.transferTo(os);
         }
     }
-
     @GetMapping
     public ResponseEntity<List<Avatar>> getAllAvatars(@RequestParam int page, @RequestParam int size) {
         List<Avatar> avatars = avatarService.getAllAvatars(page, size);

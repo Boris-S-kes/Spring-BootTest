@@ -17,6 +17,7 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
 
 import static org.apache.coyote.http11.Constants.a;
 
@@ -65,4 +66,10 @@ public class AvatarController {
             is.transferTo(os);
         }
     }
+    @GetMapping
+    public ResponseEntity<List<Avatar>> getAllAvatars(@RequestParam int page, @RequestParam int size) {
+        List<Avatar> avatars = avatarService.getAllAvatars(page, size);
+        return ResponseEntity.ok(avatars);
+    }
 }
+

@@ -1,0 +1,3 @@
+databaseChangelog:
+ -include:
+  file: Liquibase/Scripts/index-practice.sql

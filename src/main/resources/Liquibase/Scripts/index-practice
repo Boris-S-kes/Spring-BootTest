@@ -1,0 +1,7 @@
+--liquibase formated sql;
+
+--changeset your_name:1
+GREATE INDEX idx_studeunt_name ON student(name);
+
+--changeset your_name:2
+GREATE INDEX idx_faculty_name_color ON faclty (name,color);
